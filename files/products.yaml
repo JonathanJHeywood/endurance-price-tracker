@@ -1,0 +1,111 @@
+products:
+  - id: clif_bloks_18pk
+    name: "Clif Bloks Energy Chews (18-pack)"
+    category: Nutrition
+    unit: "18-pack (18 x 60g tubes)"
+    notes: "Price spike observed ~2020-2021, moderated mid-2025"
+    retailers:
+      rei:
+        url: "https://www.rei.com/product/231754/clif-bloks-energy-chews-18-pack"
+        sku: "231754"
+      running_warehouse:
+        url: "https://www.runningwarehouse.com/Clif_Shot_Bloks_Energy_Chews_18_Pack/descpage-CSBV18.html"
+      amazon:
+        asin: "B001FA1N1C"
+        search_term: "Clif Bloks Energy Chews 18 pack"
+
+  - id: sis_beta_fuel_gel
+    name: "SIS Beta Fuel Gel"
+    category: Nutrition
+    unit: "Single gel (60ml)"
+    retailers:
+      rei:
+        url: "https://www.rei.com/product/236815/sis-beta-fuel-energy-gel"
+      amazon:
+        asin: "B09NXKRGFP"
+        search_term: "SIS Beta Fuel gel 40g carb"
+      direct:
+        url: "https://www.scienceinsporthttps://www.scienceinsport.com/us/shop-sis/energy/gels/beta-fuel-gel/"
+
+  - id: precision_1500
+    name: "Precision Hydration 1500"
+    category: Hydration
+    unit: "30-sachet box"
+    retailers:
+      rei:
+        url: "https://www.rei.com/product/219789/precision-hydration-1500-electrolyte-drink-mix"
+      amazon:
+        asin: "B07WQYT9GG"
+        search_term: "Precision Hydration 1500 electrolyte 30 pack"
+      direct:
+        url: "https://www.precisionhydration.com/products/1500-electrolyte-drink"
+
+  - id: skratch_high_carb
+    name: "Skratch Labs High Carb Mix"
+    category: Nutrition
+    unit: "1lb bag"
+    retailers:
+      rei:
+        url: "https://www.rei.com/product/243215/skratch-labs-high-carb-sport-drink-mix"
+      running_warehouse:
+        url: "https://www.runningwarehouse.com/Skratch_Labs_High_Carb_Sport_Drink_Mix/descpage-SLHCSM.html"
+      amazon:
+        asin: "B07YYLHB6X"
+        search_term: "Skratch Labs High Carb Sport Drink Mix"
+
+  - id: tailwind_endurance
+    name: "Tailwind Endurance Fuel"
+    category: Nutrition
+    unit: "50-serving bag"
+    retailers:
+      rei:
+        url: "https://www.rei.com/product/167501/tailwind-nutrition-endurance-fuel"
+      amazon:
+        asin: "B01LXOBT7C"
+        search_term: "Tailwind Nutrition Endurance Fuel 50 serving"
+      direct:
+        url: "https://www.tailwindnutrition.com/collections/endurance-fuel"
+
+  - id: gu_gel_24pk
+    name: "GU Energy Gel (24-pack)"
+    category: Nutrition
+    unit: "24-pack (24 x 32g packets)"
+    retailers:
+      rei:
+        url: "https://www.rei.com/product/165618/gu-original-sports-nutrition-energy-gel-24-pack"
+      running_warehouse:
+        url: "https://www.runningwarehouse.com/GU_Energy_Gel/descpage-GUEG.html"
+      amazon:
+        asin: "B01N0XPBKI"
+        search_term: "GU Energy Gel 24 pack"
+
+  - id: maurten_gel_100
+    name: "Maurten Gel 100"
+    category: Nutrition
+    unit: "Single gel (40g)"
+    retailers:
+      amazon:
+        asin: "B07W4PNFL8"
+        search_term: "Maurten Gel 100 single"
+      direct:
+        url: "https://www.maurten.com/products/gel-100"
+
+  - id: spring_energy_canaberry
+    name: "Spring Energy Canaberry"
+    category: Nutrition
+    unit: "Single pouch (80g)"
+    retailers:
+      amazon:
+        asin: "B07BZH8KXJ"
+        search_term: "Spring Energy Canaberry"
+      direct:
+        url: "https://springenergy.com/collections/gels/products/canaberry"
+
+settings:
+  request_delay_min: 2.0      # seconds between requests (min)
+  request_delay_max: 5.0      # seconds between requests (max)
+  timeout: 15                 # request timeout in seconds
+  retries: 3
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+  cache_ttl_hours: 6          # cache live scrapes for 6 hours before re-fetching
+  wayback_max_snapshots: 20   # max historical snapshots to retrieve per product/retailer
