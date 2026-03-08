@@ -1,0 +1,11 @@
+data/prices.db
+data/*.csv
+data/*.json
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+logs/
+*.log
+.DS_Store
